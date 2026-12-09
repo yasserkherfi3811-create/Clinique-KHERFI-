@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Carnet d’Azzedine KHERFI</title>
+<meta name="claude:search" content="Carnet numérique offert à un infirmier retraité : page de dédicace, frise de son parcours de 1984 à 2016, souvenirs avec photos et dictée vocale, suivi de soins, ordonnances composées depuis l’index des médicaments et envoyées au patient par WhatsApp, SMS, e-mail ou en PDF, index de médicaments, bibliothèque médicale et outils de calcul. Bilingue français et arabe, grands boutons, texte agrandissable. Ressemble à un journal personnel ou un aide-mémoire de soins.">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="alternate icon" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#06283a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Carnet">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<b id="ttl"></b>
+<button id="bl" aria-label="Langue">العربية</button>
+<button id="s0">A−</button><button id="s1">A+</button>
+</header>
+<main>
+<section id="v-home"></section>
+<section id="v-mem" class="hid"></section>
+<section id="v-lib" class="hid"></section>
+<section id="v-ph" class="hid"></section>
+<section id="v-pt" class="hid"></section>
+<section id="v-rdv" class="hid"></section>
+<section id="v-save" class="hid"></section>
+<section id="v-tl" class="hid"></section>
+<section id="v-rx" class="hid"></section>
+<section id="v-tools" class="hid"></section>
+</main>
+<nav id="nav"></nav>
+<button id="nh" aria-label="Menu">›</button>
+<div id="modal"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="js/app.js"></script>
+<script>if("serviceWorker"in navigator&&location.protocol.indexOf("http")==0)navigator.serviceWorker.register("sw.js").catch(function(){})</script>
+</body>
+</html>
